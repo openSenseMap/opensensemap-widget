@@ -7,13 +7,13 @@ import {
   translateElements
 } from './i18n.js';
 
-const widget = document.querySelector('[data-sensebox-id]');
-const { senseboxId, initialTab } = widget.dataset;
+const widget = document.querySelector('[data-box-id]');
+const { boxId, initialTab } = widget.dataset;
 let selectedTab;
 
 const HISTORY_LENGTH = 5;
 const REFRESH_INTERVAL = 150000; // 2.5 minutes
-const API_BASE_URL = `https://api.opensensemap.org/boxes/${senseboxId}`;
+const API_BASE_URL = `https://api.opensensemap.org/boxes/${boxId}`;
 const DEPS_BASE_URL = 'https://unpkg.com/';
 
 const currentIntervals = {};
@@ -399,7 +399,7 @@ const reduceAmountOfDrawnData = function reduceAmountOfDrawnData(data) {
 
 const setFooterLinkHref = function setFooterLinkHref() {
   const footerLink = document.querySelector('.widget-footer').firstElementChild;
-  footerLink.href = `https://opensensemap.org/explore/${senseboxId}`;
+  footerLink.href = `https://opensensemap.org/explore/${boxId}`;
 };
 
 const toggleTab = function toggleTab({ target }) {

@@ -12,7 +12,7 @@ const outdir = serve ? 'public' : 'dist';
 // Relative in development, so it works on both localhost and 127.0.0.1
 const baseUrl = serve
   ? './'
-  : 'https://sensebox.github.io/opensensemap-widget/';
+  : 'https://opensensemap.github.io/opensensemap-widget/';
 
 // Copy everything in app/assets as is, keeping the directory structure
 const assets = readdirSync(ASSETS_DIR, { recursive: true, withFileTypes: true })

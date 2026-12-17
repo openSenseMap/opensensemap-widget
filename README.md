@@ -6,15 +6,15 @@ This repository contains an embeddable widget for displaying [openSenseMap/](htt
 The usage of the widget is super easy and requires just two steps
 
 ### Step 1: Find your BoxId
-Go to [https://opensensemap.org/](https://opensensemap.org/) and open a Box of your choice. Now copy the last portion of the address bar of your browser. This is your senseBox Id.
+Go to [https://opensensemap.org/](https://opensensemap.org/) and open a Box of your choice. Now copy the last portion of the address bar of your browser. This is your Box Id.
 
 ### Step 2: Insert HTML into your page
 In order to include the widget into your web page, just include the following html into your page at the desired location.
 
-Replace the `YOUR-BOX-ID` in the `src` attribute with the senseBox Id from step 1.
+Replace the `YOUR-BOX-ID` in the `src` attribute with the Box Id from step 1.
 ```html
 <iframe
-  src="https://opensensemap.github.io/opensensemap-widget/iframe.html?senseboxId=YOUR-BOX-ID"
+  src="https://opensensemap.github.io/opensensemap-widget/iframe.html?boxId=YOUR-BOX-ID"
   width="400"
   height="600"
   marginwidth="8" marginheight="8"

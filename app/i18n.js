@@ -11,7 +11,7 @@ const translations = {
     noDescription: 'Keine Beschreibung verfügbar.',
     noMeasurements: 'Leider gibt es hierfür keine aktuellen Messwerte.',
     notFound: 'Nicht gefunden',
-    notFoundDetails: 'Diese senseBox gibt es nicht (mehr).',
+    notFoundDetails: 'Diese Box gibt es nicht (mehr).',
     sensor: 'Sensor',
     sensors: 'Sensoren'
   },
@@ -26,7 +26,7 @@ const translations = {
     noDescription: 'No description available.',
     noMeasurements: 'There are no recent measurements for this sensor.',
     notFound: 'Not found',
-    notFoundDetails: 'This senseBox does not exist (anymore).',
+    notFoundDetails: 'This Box does not exist (anymore).',
     sensor: 'Sensor',
     sensors: 'Sensors'
   }

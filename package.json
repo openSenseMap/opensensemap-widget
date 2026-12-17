@@ -1,7 +1,7 @@
 {
   "name": "opensensemap-widget",
   "version": "1.0.0",
-  "repository": "git@github.com:sensebox/opensensemap-widget.git",
+  "repository": "git@github.com:openSenseMap/opensensemap-widget.git",
   "author": "ubergesundheit <ubergesundheit@googlemail.com>",
   "license": "MIT",
   "scripts": {

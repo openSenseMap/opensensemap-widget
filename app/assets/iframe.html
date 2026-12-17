@@ -11,7 +11,7 @@ body { box-sizing: border-box; margin: 0; padding: 8px; }
 </head>
 <body>
 <!-- widget container with deafult values -->
-<div data-sensebox-id="57fb712811347b0011c10e80" style="width:100%;height:100%;"></div>
+<div data-box-id="57fb712811347b0011c10e80" style="width:100%;height:100%;"></div>
 
 <!-- bootstrap script for iframe -->
 <script type="text/javascript">
@@ -26,7 +26,7 @@ query.forEach(function(elem, i, arr) {
 
 // set values
 var widget = document.querySelector('div');
-widget.dataset.senseboxId = q.senseboxId;
+widget.dataset.boxId = q.boxId;
 if (q.initialTab)
   widget.dataset.initialTab = q.initialTab;
 </script>
